@@ -1,7 +1,19 @@
+import java.util.Arrays;
+
+/**
+ * 冒泡排序（Bubble Sort）示例
+ *
+ * 基本思想：重复地比较相邻的两个元素，如果顺序错误就交换它们。
+ * 每一轮遍历都会把当前未排序部分的最大值"冒泡"到末尾。
+ *
+ * 时间复杂度：最坏/平均 O(n^2)，最好 O(n)（已有序时配合 swapped 优化提前退出）
+ * 空间复杂度：O(1)（原地排序）
+ * 稳定性：稳定排序
+ */
 public class BubbleSort {
 
     /**
-     * 冒泡排序方法
+     * 冒泡排序方法（升序）
      * @param arr 待排序的整数数组
      */
     public static void bubbleSort(int[] arr) {
